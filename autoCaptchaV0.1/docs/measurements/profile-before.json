@@ -1,0 +1,45 @@
+{
+  "direct_correct": 500,
+  "direct_count": 500,
+  "cold_ms": 49.07210008241236,
+  "direct_ms": 2.3480922002345324,
+  "cumulative_ms": {
+    "segments": 0.9099,
+    "equals_score": 0.0759,
+    "solve": 3.8398,
+    "decode": 0.6624,
+    "variants": 0.7964,
+    "recognize": 2.359,
+    "threshold": 0.0479,
+    "parse": 0.0232,
+    "feature": 0.1658
+  },
+  "browser": {
+    "count": 60,
+    "exact": 60,
+    "solved": 60,
+    "accepted": 60,
+    "failure_rate": 0.0,
+    "mean_ms": 155.45666833252957,
+    "python_cpu_seconds": 1.609375,
+    "failures": []
+  },
+  "stages_ms": {
+    "Page.evaluate": 4.233491645815472,
+    "Locator.screenshot": 92.73499834040801,
+    "arithmetic_qa.browser.solve": 4.622191675783445,
+    "Locator.is_visible": 2.635649991376946,
+    "Locator.fill": 7.210540010904272,
+    "Locator.click": 40.019144983186074,
+    "Locator.wait_for": 3.6414766722979643
+  },
+  "calls": {
+    "Page.evaluate": 60,
+    "Locator.screenshot": 60,
+    "arithmetic_qa.browser.solve": 60,
+    "Locator.is_visible": 60,
+    "Locator.fill": 60,
+    "Locator.click": 60,
+    "Locator.wait_for": 60
+  }
+}

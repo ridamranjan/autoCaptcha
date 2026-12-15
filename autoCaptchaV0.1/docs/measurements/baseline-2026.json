@@ -1,0 +1,43 @@
+{
+  "held": {
+    "count": 14,
+    "exact": 14,
+    "solved": 14,
+    "accepted": 14,
+    "failure_rate": 0.0,
+    "mean_ms": 140.55038571158158,
+    "python_cpu_seconds": 0.53125,
+    "failures": []
+  },
+  "synthetic": {
+    "count": 500,
+    "exact": 496,
+    "solved": 496,
+    "accepted": 496,
+    "failure_rate": 0.008000000000000007,
+    "mean_ms": 122.00315980007872,
+    "python_cpu_seconds": 8.125,
+    "failures": [
+      [
+        54,
+        "23+56",
+        "ValueError"
+      ],
+      [
+        114,
+        "62-9",
+        "ValueError"
+      ],
+      [
+        176,
+        "6+10",
+        "ValueError"
+      ],
+      [
+        306,
+        "18-91",
+        "ValueError"
+      ]
+    ]
+  }
+}

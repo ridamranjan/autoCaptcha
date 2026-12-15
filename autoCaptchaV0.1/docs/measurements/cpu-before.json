@@ -1,0 +1,36 @@
+{
+  "inline": {
+    "summary": {
+      "count": 120,
+      "exact": 120,
+      "solved": 120,
+      "accepted": 120,
+      "failure_rate": 0.0,
+      "mean_ms": 64.33259749901481,
+      "python_cpu_seconds": 2.03125,
+      "failures": []
+    },
+    "cpu_ms": {
+      "capture": 1.5625,
+      "solve": 10.546875,
+      "other": 4.817708333333333
+    }
+  },
+  "screenshots": {
+    "summary": {
+      "count": 120,
+      "exact": 120,
+      "solved": 120,
+      "accepted": 120,
+      "failure_rate": 0.0,
+      "mean_ms": 147.50856916652992,
+      "python_cpu_seconds": 2.96875,
+      "failures": []
+    },
+    "cpu_ms": {
+      "capture": 2.2135416666666665,
+      "solve": 19.401041666666668,
+      "other": 3.125
+    }
+  }
+}

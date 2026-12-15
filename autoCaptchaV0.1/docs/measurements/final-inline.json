@@ -1,0 +1,32 @@
+{
+  "held": {
+    "count": 14,
+    "exact": 14,
+    "solved": 14,
+    "accepted": 14,
+    "failure_rate": 0.0,
+    "mean_ms": 76.05767857083785,
+    "python_cpu_seconds": 0.25,
+    "failures": []
+  },
+  "regression_2026": {
+    "count": 500,
+    "exact": 500,
+    "solved": 500,
+    "accepted": 500,
+    "failure_rate": 0.0,
+    "mean_ms": 54.492182000074536,
+    "python_cpu_seconds": 3.390625,
+    "failures": []
+  },
+  "fresh_73129": {
+    "count": 500,
+    "exact": 500,
+    "solved": 500,
+    "accepted": 500,
+    "failure_rate": 0.0,
+    "mean_ms": 56.45865960000083,
+    "python_cpu_seconds": 3.390625,
+    "failures": []
+  }
+}
