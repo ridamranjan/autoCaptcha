@@ -17,7 +17,7 @@ from synthetic import generate
 def check(command, folder, expected, isolated):
     env = os.environ.copy()
     if isolated:
-        env["PATH"] = str(Path(env["SystemRoot"]) / "System32")
+        env["PATH"] = str(Path(os.environ["SYSTEMROOT"]) / "System32")
         for key in ("PYTHONPATH", "PYTHONHOME", "VIRTUAL_ENV"):
             env.pop(key, None)
     result = subprocess.run(
@@ -27,8 +27,10 @@ def check(command, folder, expected, isolated):
         capture_output=True,
         text=True,
         timeout=120,
-        check=True,
+        check=False,
     )
+    if result.returncode:
+        raise RuntimeError(f"Exit {result.returncode}: {result.stderr}")
     if result.stdout.splitlines() != [" ".join(expected)]:
         raise RuntimeError(f"Unexpected answers: {result.stdout!r}")
 
