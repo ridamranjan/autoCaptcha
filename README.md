@@ -30,6 +30,14 @@ Both modes passed 1,014 of 1,014 local form checks (14 held-out PNGs and 1,000 s
 
 The [benchmark report](autoCaptchaV0.1/docs/BENCHMARK.md) describes the sequential measurements. Synthetic samples use known fonts. The small private set covers one style. No live application acceptance rate has been established. Overlapping glyphs, heavy distortion, different fonts and CSS changes can produce errors. Confidence is uncalibrated. The optional external OCR engine remains unverified.
 
+## Windows folder tool
+
+The [standalone workflow](https://github.com/ridamranjan/autoCaptcha/actions/workflows/windows-exe.yml) builds an **unsigned** Windows x64 test artifact from [solve_folder.py](solve_folder.py). It is separate from the v0.1.0 wheel. Extract the ZIP and, where Windows policy permits, run `.\solve_folder.exe "C:\QA\images"` from PowerShell. Keep Windows protections enabled if execution is blocked.
+
+The tool scans nested folders for images and JSON containing imagePng, groups matching basenames and prints space-separated answers. Folders sort by path, then files by natural filename order. A question mark indicates a failed challenge and the program exits with status 1. Use only authorized local fixtures.
+
+[Code signing policy](SIGNING.md) · [Approval and setup instructions](SIGNING.md#before-applying)
+
 ## Maintenance
 
 See the [changelog](CHANGELOG.md), [development guide](CONTRIBUTING.md), [agent instructions](AGENTS.md), [security policy](SECURITY.md) and [MIT license](LICENSE). Keep Git at this root. The version directory can be copied independently.
