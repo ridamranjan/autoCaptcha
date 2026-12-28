@@ -1,0 +1,1 @@
+glyphs=5100 raw_errors=0 hybrid_errors=0 fallbacks=3

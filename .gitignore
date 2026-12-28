@@ -39,4 +39,3 @@ htmlcov/
 .DS_Store
 Thumbs.db
 /results*.json
-/autoCaptchaV0.1/*.json

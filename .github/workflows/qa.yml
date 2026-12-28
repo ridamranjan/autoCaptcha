@@ -1,14 +1,17 @@
-name: Windows QA
+name: QA
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
   verify:
-    runs-on: windows-latest
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
     timeout-minutes: 15
     defaults:
       run:
-        working-directory: autoCaptchaV0.1
+        working-directory: AutoCaptcha_v1.0.0
     steps:
       - uses: actions/checkout@v6
         with:
@@ -16,7 +19,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - run: python -m pip install ".[browser]" ruff
+      - run: python -m pip install -r requirements.txt . ruff
+      - run: python -m pip check
       - run: ruff check .
       - run: ruff format --check .
       - run: python -m unittest discover -s tests -v

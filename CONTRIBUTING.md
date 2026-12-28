@@ -1,15 +1,22 @@
 # Contributing
 
-Use a branch in the root repository. Install the release as described in README.md. From autoCaptchaV0.1 with the virtual environment activated, run
+Work on a branch in the root repository. From AutoCaptcha_v1.0.0, use a Python
+3.11+ virtual environment and run
 
-```powershell
-python -m pip install -e ".[browser]" ruff
+```text
+python -m pip install -r requirements.txt . ruff
+python -m pip check
 ruff check .
 ruff format --check .
 python -m unittest discover -s tests -v
 python -m pip wheel --no-deps . -w dist
 ```
 
-Use Windows with Edge, Arial, Times New Roman and Consolas for the browser and synthetic tests. The original fixture test skips when private PNGs are absent. Add synthetic regression coverage for changes. Keep the parser strict and the browser adapter opt-in. Never attach credentials or original challenge payloads.
+The Arial Bold test skips if the original font is unavailable. Use synthetic
+data for regression coverage and keep private fixtures and keys out of Git.
+Keep the parser strict and never execute recognized text.
 
-For performance changes, run the [benchmark procedure](autoCaptchaV0.1/README.md#measurements) with no other project workloads. Report counts, CPU, latency, system details and deviations. Include documentation changes in the same pull request. Run git diff --check and inspect staged files before committing.
+For performance changes, run the keyed benchmark and startup measurements
+serially. Record counts, skips, errors, timings and the environment in the
+[release docs](AutoCaptcha_v1.0.0/docs/results.md). Check both READMEs and run
+git diff --check before committing.

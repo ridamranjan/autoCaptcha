@@ -1,0 +1,13 @@
+Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41 x86_64 3.12.16 NumPy 2.5.5 Pillow 13.0.0
+model name: 12th Gen Intel(R) Core(TM) i7-1255U
+Ruff 0.17.8
+All checks passed!
+8 files already formatted
+Ran 5 tests in 0.045s
+OK (skipped=1)
+Skip: Arial Bold is required for the original font fixture
+seconds=54.15236089800001 peak_rss_bytes=38891520
+total=10000 errors=0
+columns=milliseconds,peak_rss_bytes
+solve.py [(79.62, 24600576), (96.03, 24629248), (94.85, 24723456), (78.97, 24756224), (85.49, 24891392), (80.34, 24748032), (83.71, 24641536)] median 83.71 24723456
+standalone_answer_matches_key

@@ -1,0 +1,2 @@
+seconds=13.73051179992035 peak_working_set_bytes=36233216
+total=10000 errors=0

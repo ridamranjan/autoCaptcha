@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.0
+
+- Consolidated the release into AutoCaptcha_v1.0.0.
+- Added a standalone raw-PNG handler, dependency setup, and manual examples.
+
 ## 0.1.0 — unreleased
 
 - Packaged the offline arithmetic matcher, strict parser, CLI and optional Playwright adapter in a standalone src layout.

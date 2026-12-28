@@ -1,0 +1,10 @@
+/temp.txt
+/results-*.txt
+/examples/captcha.png
+/examples/temp.txt
+/examples/.ocr-env/
+/captcha.png
+
+/refine.py
+/.venv-refine/
+/setup.py

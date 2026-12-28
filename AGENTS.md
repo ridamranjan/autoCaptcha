@@ -1,6 +1,6 @@
 # Working in autoCaptcha
 
-Keep one repository at the root. The release under autoCaptchaV0.1 must install independently. Put reusable code in src/arithmetic_qa, test-only dependencies and synthetic generation in tests, runnable usage in examples and measured evidence in docs. Keep metadata and both MIT notices synchronized.
+Keep one repository at the root. The release under AutoCaptcha_v1.0.0 must install independently. Put reusable code in src/arithmetic_qa, test-only dependencies and synthetic generation in tests, runnable usage in examples and measured evidence in docs. Keep metadata and both MIT notices synchronized.
 
 Use Python 3.11+ and Ruff. Preserve strict two-operand parsing, bounded retries, exact origin checks, one submission and caller ownership of sessions. Never execute recognized text. Do not change process-wide OpenCV settings on import. Keep Playwright optional for offline OCR.
 
